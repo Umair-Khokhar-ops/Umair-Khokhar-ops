@@ -21,9 +21,11 @@ I focus on building maintainable software that is secure, testable and dependabl
 - Use AI tools critically: review, understand and validate every change I submit.
 - Take responsibility for work from diagnosis through verification.
 
-## Public portfolio
+## GitHub & Technical Portfolio
 
-This portfolio is being developed through independent, original demonstrations and open-source contributions. I will link completed work here as it becomes reproducible and ready for review.
+Much of my engineering work involves private enterprise repositories and proprietary systems.
+
+My public portfolio is intended to demonstrate technical capabilities through independent implementations, reference architectures, practical examples, and engineering documentation without disclosing confidential information.
 
 I respect intellectual property and confidentiality. Proprietary code, data, internal documentation and credentials are not shared in this portfolio.
 
