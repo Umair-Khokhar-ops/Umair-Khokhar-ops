@@ -1,64 +1,33 @@
-
 # Umair Khokhar
 
-### Senior Full-Stack Engineer & Architect
+**Full-Stack Software Engineer | Backend, API Reliability, Identity & Security**
 
-**Secure Software Engineering | Identity & Access Management | DevOps | Enterprise System Integration**
+I focus on building maintainable software that is secure, testable and dependable in real operational conditions. I am developing deeper expertise in system design, backend engineering, application security and Linux-based deployment.
 
----
+## Technical focus
 
-## About Me
+- **Backend and APIs:** TypeScript, JavaScript, Node.js, REST APIs and PostgreSQL.
+- **Full-stack development:** React and web application integration.
+- **Identity and security:** OAuth 2.0, OpenID Connect, authentication, authorization and least-privilege access.
+- **Reliability and delivery:** automated tests, Docker, Linux, CI/CD, observability and recovery.
+- **Data engineering and ML:** Python, time-series processing, feature engineering and reproducible evaluation.
 
-I am a Full-Stack Engineer and Architect focused on building secure, scalable, and maintainable software systems.
+## How I work
 
-My technical focus spans application architecture, backend and frontend development, identity and access management, secure API integration, infrastructure automation, and blockchain-based enterprise solutions.
+- Make small, focused changes with clear acceptance criteria.
+- Reproduce a defect before choosing a fix; test both the correction and existing behavior.
+- Consider security, failure modes and operational trade-offs.
+- Document decisions and provide reproducible verification steps.
+- Use AI tools critically: review, understand and validate every change I submit.
+- Take responsibility for work from diagnosis through verification.
 
-I approach software engineering with an emphasis on security, reliability, maintainability, and practical business requirements.
+## Public portfolio
 
-## Core Expertise
+This portfolio is being developed through independent, original demonstrations and open-source contributions. I will link completed work here as it becomes reproducible and ready for review.
 
-| Domain | Technical Focus |
-| --- | --- |
-| Software Architecture | System design, modular architecture, enterprise integration |
-| Full-Stack Engineering | Backend services, frontend applications, REST APIs |
-| Identity & Access Management | OAuth 2.0, OpenID Connect, Keycloak, RBAC |
-| Application Security | Authentication, authorization, secure API integration |
-| DevOps & Infrastructure | Docker, Linux, Nginx, CI/CD, cloud deployment |
-| Blockchain Engineering | Hyperledger Fabric, permissioned blockchain systems |
-| Automation | PowerShell, Bash, deployment and operational workflows |
+I respect intellectual property and confidentiality. Proprietary code, data, internal documentation and credentials are not shared in this portfolio.
 
-## How I Can Help
-
-- Design and develop secure full-stack applications.
-- Implement authentication, authorization, and identity management solutions.
-- Integrate Keycloak, OAuth 2.0, and OpenID Connect.
-- Develop and integrate REST APIs and backend services.
-- Containerize applications and improve deployment workflows.
-- Troubleshoot complex application and infrastructure issues.
-- Design and integrate enterprise blockchain solutions.
-- Improve the security, reliability, and maintainability of existing systems.
-
-## Engineering Principles
-
-- Security by design
-- Clean and maintainable architecture
-- Least-privilege access control
-- Reproducible deployments
-- System reliability and observability
-- Clear technical documentation
-- Business-oriented problem solving
-
-## GitHub & Technical Portfolio
-
-Much of my engineering work involves private enterprise repositories and proprietary systems.
-
-My public portfolio is intended to demonstrate technical capabilities through independent implementations, reference architectures, practical examples, and engineering documentation without disclosing confidential information.
-
-## Connect With Me
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/umairalikhokhar/)
 - [GitHub](https://github.com/Umair-Khokhar-ops)
-
----
-
-**Building secure, reliable, and maintainable software systems.**
